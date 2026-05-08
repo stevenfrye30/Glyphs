@@ -1,8 +1,8 @@
 # Glyphs
 
-[Open Glyphs →](./index.html)
+[Enter Glyphs →](https://stevenfrye30.github.io/Glyphs/)
 
 A small paleographer's plate book. Two plates, one descent step:
 Proto-Sinaitic *ʾalp* → Phoenician *aleph*.
 
-See `GLYPHS_CONSTITUTION.md` for what the room is and is not.
+[Constitution](./GLYPHS_CONSTITUTION.md)
